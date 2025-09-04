@@ -8,7 +8,7 @@ Created primarily as a **learning and demonstration project** to explore command
 
 Experiment, learn and extend it! 😎
 
----
+
 
 ## Installation
 
@@ -24,7 +24,7 @@ Run it directly:
 ./xpr [file] [option] [arguments...]
 ```
 
----
+
 
 ## Options & Examples
 
@@ -67,7 +67,7 @@ Run it directly:
     ```
     
 
----
+
 
 ## License
 
