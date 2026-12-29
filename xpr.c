@@ -59,7 +59,7 @@ int output(const char *fname) {
     FILE *fp = fopen(fname, "r");
     if (!fp) return -1;
 
-    char c;
+    int c;
     int ln = 1;
     printf("%3d. ", ln);
     while ((c = fgetc(fp)) != EOF) {
